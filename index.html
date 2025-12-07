@@ -2,108 +2,371 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Crafty Hands - Home</title>
-  <link rel="stylesheet" href="style.css" />
-  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Open+Sans&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <title>Artisan Crafts</title>
 </head>
-<body>
 
-  <!-- Header / Navbar -->
-  <header>
-    <nav class="navbar">
-      <h1 class="logo" style="color: #ddd;">Crafty Hands</h1>
-      <ul class="nav-links">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
-      </ul>
+<body class="bg-white text-white">
+
+<!-- NAVBAR -->
+<header class="fixed top-0 left-0 w-full z-20 bg-white/20 backdrop-blur-md border-b border-white/20">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+    <!-- Branding -->
+    <h1 class="text-2xl md:text-3xl font-extrabold text-orange-500">Artisan Crafts</h1>
+
+    <!-- Desktop Menu -->
+    <nav class="hidden md:flex items-center space-x-8 text-sm text-gray-900 font-semibold">
+      <a href="#" class="hover:text-orange-500">Home</a>
+      <a href="#" class="hover:text-orange-500">Categories</a>
+      <a href="#" class="hover:text-orange-500">Gallery</a>
+      <a href="#" class="hover:text-orange-500">About</a>
+      <a href="#" class="hover:text-orange-500">Contact</a>
     </nav>
-  </header>
 
-  <!-- Banner -->
-  <section class="banner">
-    <img src="/images/pexels-koolshooters-9736922.jpg" alt="Craft Banner" />
-    <div class="banner-text">
-      <h2>Beautiful Handmade Crafts</h2>
-      <p>Unique. Handcrafted. Sustainable.</p>
-    </div>
-  </section>
+    <!-- CTA Button -->
+    <button class="hidden md:block bg-orange-500 hover:bg-orange-600 px-4 py-2 rounded text-white text-sm">
+      Get in Touch
+    </button>
 
-  <!-- Featured Crafts -->
-  <section class="featured">
-    <h2 style="color: #8c4615">Featured Crafts</h2>
-    <div class="craft-grid">
-      <div class="craft-item">
-        <img src="./images/pexels-n-voitkevich-5128655.jpg" alt="Craft 1">
-        <h3 style="color: #8c4615">Woven Basket</h3>
-      </div>
-      <div class="craft-item">
-        <img src="/images/pexels-nur-tok-1105432560-30790596.jpg" alt="Craft 2">
-        <h3 style="color: #8c4615">Macrame Plant Hanger</h3>
-      </div>
-      <div class="craft-item">
-        <img src="./images/pexels-valeria-ushakova-603898-3094220.jpg" alt="Craft 3">
-        <h3 style="color: #8c4615">Clay Pot</h3>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="site-footer">
-  <div class="footer-container">
-    
-    <!-- About Section -->
-    <div class="footer-about">
-      <h3>Crafty Hands</h3>
-      <p>
-        Celebrating the beauty of handmade crafts while empowering local artisans. 
-        Each piece we create tells a story of tradition, skill, and love.
-      </p>
-    </div>
-
-    <!-- Quick Links -->
-    <div class="footer-links">
-      <h4>Quick Links</h4>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="about.html">About Us</a></li>
-        <li><a href="products.html">Products</a></li>
-        <li><a href="contact.html">Contact Us</a></li>
-      </ul>
-    </div>
-
-    <!-- Contact Info -->
-    <div class="footer-contact">
-      <h4>Contact Us</h4>
-      <p><strong>Address:</strong> 123 Craft Street, Handmade Town, India</p>
-      <p><strong>Email:</strong> <a href="mailto:info@craftyhands.com">info@craftyhands.com</a></p>
-      <p><strong>Phone:</strong> +91 98765 43210</p>
-      <div class="social-icons">
-        <a href="#"><img src="assets/images/facebook.svg" alt="Facebook"></a>
-        <a href="#"><img src="assets/images/instagram.svg" alt="Instagram"></a>
-        <a href="#"><img src="assets/images/twitter.svg" alt="Twitter"></a>
-      </div>
-    </div>
-
-    <!-- Newsletter -->
-    <div class="footer-newsletter">
-      <h4>Stay Updated</h4>
-      <p>Subscribe to get the latest craft news, updates, and special offers.</p>
-      <form>
-        <input type="email" placeholder="Enter your email" required>
-        <button type="submit">Subscribe</button>
-      </form>
-    </div>
+    <!-- Mobile Menu Button -->
+    <button class="md:hidden text-orange-500 text-3xl" onclick="document.getElementById('mobileNav').classList.toggle('hidden')">
+      ☰
+    </button>
 
   </div>
 
-  <div class="footer-bottom">
-    <p>© 2025 Crafty Hands. All Rights Reserved.</p>
+  <!-- Mobile Nav -->
+  <div id="mobileNav" class="hidden md:hidden bg-white text-gray-900 px-6 py-4 space-y-4 font-medium">
+    <a href="#" class="block">Home</a>
+    <a href="#" class="block">Categories</a>
+    <a href="#" class="block">Gallery</a>
+    <a href="#" class="block">About</a>
+    <a href="#" class="block">Contact</a>
+
+    <button class="w-full bg-orange-500 hover:bg-orange-600 px-4 py-2 rounded text-white">
+      Get in Touch
+    </button>
+  </div>
+</header>
+
+
+<!-- HERO SECTION -->
+<section class="relative w-full h-[85vh] md:h-screen flex items-center">
+  <img src="images/pexels-koolshooters-9736922.jpg"
+       class="absolute inset-0 w-full h-full object-cover brightness-[0.55]">
+
+  <div class="relative max-w-6xl mx-auto px-6 mt-20 md:mt-0">
+    <h2 class="text-4xl md:text-6xl font-bold leading-tight">
+      Handcrafted Excellence
+    </h2>
+
+    <p class="mt-4 max-w-xl text-gray-200 text-sm md:text-lg">
+      Discover unique, handmade treasures crafted by skilled artisans.
+      Each piece tells a story of passion and craftsmanship.
+    </p>
+
+    <button class="mt-6 bg-orange-500 hover:bg-orange-600 px-6 py-3 text-white font-semibold rounded-lg">
+      Explore Collection
+    </button>
+  </div>
+</section>
+
+
+<!-- ABOUT SECTION -->
+<section class="w-full py-16 bg-white border-t border-b border-gray-300">
+  <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+    <img src="images/bghandi.jpg"
+         class="w-full h-72 md:h-[420px] object-cover rounded-2xl shadow-xl">
+
+    <div>
+      <h2 class="text-3xl md:text-4xl font-bold text-[#8B4513]">Our Story</h2>
+
+      <h4 class="text-orange-600 font-semibold mt-2">
+        Preserving Traditional Craftsmanship
+      </h4>
+
+      <p class="text-gray-800 mt-4 leading-relaxed">
+        We are a collective of artisans preserving traditional handicraft
+        techniques and transforming them into modern masterpieces.
+      </p>
+
+      <div class="grid grid-cols-2 gap-5 mt-8">
+
+        <div class="border border-yellow-200 p-5 rounded-xl bg-white shadow-md">
+          <h3 class="text-orange-600 text-2xl font-bold">25+</h3>
+          <p class="text-gray-800 text-sm">Years of Experience</p>
+        </div>
+
+        <div class="border border-yellow-200 p-5 rounded-xl bg-white shadow-md">
+          <h3 class="text-orange-600 text-2xl font-bold">50+</h3>
+          <p class="text-gray-800 text-sm">Artisan Partners</p>
+        </div>
+
+        <div class="border border-yellow-200 p-5 rounded-xl bg-white shadow-md">
+          <h3 class="text-orange-600 text-2xl font-bold">2000+</h3>
+          <p class="text-gray-800 text-sm">Happy Customers</p>
+        </div>
+
+        <div class="border border-yellow-200 p-5 rounded-xl bg-white shadow-md">
+          <h3 class="text-orange-600 text-2xl font-bold">500+</h3>
+          <p class="text-gray-800 text-sm">Unique Pieces</p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ESTABLISHED SECTION -->
+<section class="w-full py-16 bg-white border-t border-b border-gray-300">
+  <h2 class="text-center text-3xl md:text-4xl font-bold text-[#8c4615]">
+    Established Since 2020
+  </h2>
+
+  <hr class="w-40 border-t-2 border-orange-500 mx-auto mt-3 mb-10">
+
+  <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center px-6 md:px-16">
+
+    <p class="text-gray-800 leading-relaxed">
+      Crafting Excellence with Every Handmade Creation. We produce
+      traditional and modern artworks using the finest techniques passed
+      down through generations.
+    </p>
+
+    <img src="images/esbn.jpeg" 
+         class="w-full max-w-xs md:max-w-sm rounded-xl shadow-lg object-cover">
+  </div>
+</section>
+
+
+<!-- FEATURED COLLECTION -->
+<section class="w-full py-14 bg-white border-t border-b border-gray-300">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <h2 class="text-center text-3xl md:text-4xl font-bold text-[#8B4513]">
+      Featured Collection
+    </h2>
+
+    <p class="text-center text-gray-800 mt-3 text-sm md:text-lg">
+      A selection of handcrafted masterpieces
+    </p>
+
+
+    <!-- FILTER BUTTONS -->
+    <div class="flex flex-wrap justify-center gap-3 mt-6">
+      <button class="px-5 py-2 rounded-full bg-orange-500 text-white text-sm font-medium">All</button>
+      <button class="px-5 py-2 rounded-full bg-gray-100 text-gray-700 hover:bg-orange-100">Pottery</button>
+      <button class="px-5 py-2 rounded-full bg-gray-100 text-gray-700 hover:bg-orange-100">Textiles</button>
+      <button class="px-5 py-2 rounded-full bg-gray-100 text-gray-700 hover:bg-orange-100">Woodwork</button>
+      <button class="px-5 py-2 rounded-full bg-gray-100 text-gray-700 hover:bg-orange-100">Jewelry</button>
+    </div>
+
+
+    <!-- PRODUCT GRID -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 mt-10">
+
+      <!-- Card -->
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:scale-105 transition duration-300">
+        <img src="images/potss.jpg" class="w-full h-56 object-cover hover:scale-110 transition duration-500">
+        <div class="p-5">
+          <h3 class="font-semibold text-black">Artisan Clay Vase</h3>
+          <p class="text-gray-500 text-sm mt-1">Hand-thrown ceramic vase</p>
+          <div class="flex justify-between mt-3">
+            <span class="text-orange-600 font-bold">$89</span>
+            <span class="text-gray-400 text-xs">HANDMADE</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:scale-105 transition">
+        <img src="images/basskets.jpg" class="w-full h-56 object-cover hover:scale-110 transition">
+        <div class="p-5">
+          <h3 class="font-semibold text-black">Woven Wall Basket</h3>
+          <p class="text-gray-500 text-sm mt-1">Traditional basket</p>
+          <div class="flex justify-between mt-3">
+            <span class="text-orange-600 font-bold">$45</span>
+            <span class="text-gray-400 text-xs">HANDMADE</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:scale-105 transition">
+        <img src="images/statue.jpg" class="w-full h-56 object-cover hover:scale-110 transition">
+        <div class="p-5">
+          <h3 class="font-semibold text-black">Wooden Statue</h3>
+          <p class="text-gray-500 text-sm mt-1">Decorative sculpture</p>
+          <div class="flex justify-between mt-3">
+            <span class="text-orange-600 font-bold">$120</span>
+            <span class="text-gray-400 text-xs">HANDMADE</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="bg-white rounded-xl shadow-lg overflow-hidden border border-gray-100 hover:scale-105 transition">
+        <img src="images/ring.jpg" class="w-full h-56 object-cover hover:scale-110 transition">
+        <div class="p-5">
+          <h3 class="font-semibold text-black">Gold Ring Set</h3>
+          <p class="text-gray-500 text-sm mt-1">Handcrafted gold rings</p>
+          <div class="flex justify-between mt-3">
+            <span class="text-orange-600 font-bold">$199</span>
+            <span class="text-gray-400 text-xs">HANDMADE</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- EXPLORE SECTION -->
+<section class="w-full py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <h2 class="text-center text-3xl md:text-4xl font-bold text-[#8B4513]">
+      Explore Our Crafts
+    </h2>
+
+    <p class="text-center text-gray-900 mt-3 max-w-2xl mx-auto">
+      Discover handcrafted treasures across multiple categories.
+    </p>
+
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 mt-10">
+
+      <div class="relative rounded-xl overflow-hidden shadow-lg group">
+        <img src="images/pottery.jpg" class="w-full h-60 object-cover group-hover:scale-105 transition duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/50"></div>
+        <h3 class="absolute bottom-4 left-4 text-white text-xl font-semibold">Pottery</h3>
+      </div>
+
+      <div class="relative rounded-xl overflow-hidden shadow-lg group">
+        <img src="images/textiles.jpg" class="w-full h-60 object-cover group-hover:scale-105 transition">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/50"></div>
+        <h3 class="absolute bottom-4 left-4 text-white text-xl font-semibold">Textiles</h3>
+      </div>
+
+      <div class="relative rounded-xl overflow-hidden shadow-lg group">
+        <img src="images/wood.jpg" class="w-full h-60 object-cover group-hover:scale-105 transition">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/50"></div>
+        <h3 class="absolute bottom-4 left-4 text-white text-xl font-semibold">Woodwork</h3>
+      </div>
+
+      <div class="relative rounded-xl overflow-hidden shadow-lg group">
+        <img src="images/jewellary.jpg" class="w-full h-60 object-cover group-hover:scale-105 transition">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/50"></div>
+        <h3 class="absolute bottom-4 left-4 text-white text-xl font-semibold">Jewelry</h3>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- CONTACT SECTION -->
+<section class="w-full py-16 bg-[#FAFAF5]">
+  <div class="max-w-6xl mx-auto px-6">
+
+    <h2 class="text-3xl md:text-4xl text-center font-bold text-[#8B4513]">Get In Touch</h2>
+    <hr class="w-20 border-orange-500 mx-auto mt-4">
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mt-12">
+
+      <div class="space-y-5">
+
+        <div class="flex items-center gap-4 p-5 bg-white rounded-xl shadow-md">
+          <div class="w-20 h-20 flex items-center justify-center bg-yellow-100 text-yellow-700 font-bold text-lg rounded-xl">Email</div>
+          <div>
+            <h4 class="font-semibold">Email</h4>
+            <p class="text-gray-800 text-sm">hello@artisancrafts.com</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 p-5 bg-white rounded-xl shadow-md">
+          <div class="w-20 h-20 flex items-center justify-center bg-yellow-100 text-yellow-700 font-bold text-lg rounded-xl">Phone</div>
+          <div>
+            <h4 class="font-semibold">Phone</h4>
+            <p class="text-gray-800 text-sm">+91 23568912</p>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-4 p-5 bg-white rounded-xl shadow-md">
+          <div class="w-20 h-20 flex items-center justify-center bg-yellow-100 text-yellow-700 font-bold text-lg rounded-xl">Address</div>
+          <div>
+            <h4 class="font-semibold">Location</h4>
+            <p class="text-gray-800 text-sm">Artisan Street, Craft City</p>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="bg-white p-8 rounded-xl shadow-md">
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <div>
+            <label class="text-sm text-gray-600">Your Name</label>
+            <input class="w-full mt-1 border border-gray-300 rounded-md px-3 py-2 focus:border-orange-500">
+          </div>
+          <div>
+            <label class="text-sm text-gray-600">Email Address</label>
+            <input class="w-full mt-1 border border-gray-300 rounded-md px-3 py-2 focus:border-orange-500">
+          </div>
+        </div>
+
+        <div class="mt-5">
+          <label class="text-sm text-gray-600">Subject</label>
+          <input class="w-full mt-1 border border-gray-300 rounded-md px-3 py-2 focus:border-orange-500">
+        </div>
+
+        <div class="mt-5">
+          <label class="text-sm text-gray-600">Message</label>
+          <textarea rows="5" class="w-full mt-1 border border-gray-300 rounded-md px-3 py-2 focus:border-orange-500"></textarea>
+        </div>
+
+        <button class="w-full mt-6 bg-[#B95C1D] hover:bg-[#a24f18] text-white py-3 rounded-md font-semibold">
+          Send Message
+        </button>
+
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer class="w-full bg-gradient-to-b from-[#8B3E0F] to-[#4A1F05] text-white py-10">
+  <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-10">
+
+    <div>
+      <h2 class="text-xl font-bold">Artisan Crafts</h2>
+      <p class="text-sm text-gray-200 mt-2">Handcrafted pieces made with tradition.</p>
+    </div>
+
+    <div>
+      <h3 class="font-semibold text-sm">Shop</h3>
+      <ul class="mt-3 space-y-1 text-gray-200 text-xs">
+        <li>Pottery</li>
+        <li>Woodwork</li>
+        <li>Jewelry</li>
+        <li>Textiles</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3 class="font-semibold text-sm">Support</h3>
+      <ul class="mt-3 space-y-1 text-gray-200 text-xs">
+        <li>Contact</li>
+        <li>Shipping</li>
+        <li>Returns</li>
+      </ul>
+    </div>
+
   </div>
 </footer>
-
 
 </body>
 </html>
